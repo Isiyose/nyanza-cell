@@ -1,0 +1,5 @@
+{
+  "name": "nyanza cell Dashboard",
+  "description": "A modern administrative dashboard for Nyanza Cell, Kicukiro District featuring citizen management, geospatial mapping, real-time notifications, and automated SMS communication.",
+  "requestFramePermissions": []
+}
